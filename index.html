@@ -66,10 +66,11 @@
         <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" title="Visitar nuestro Instagram" class="shrink-0 group">
           <div class="w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-[#c81018] bg-white shadow-md flex items-center justify-center group-hover:scale-105 transition">
             <img
-              src="./Gemini_Generated_Image_dbfe8e9cc44ae2cd_3.png"
+              src="./Gemini_Generated_Image_dbfe8e9cc44ae2cd_4.png"
+              data-fallbacks='["./Gemini_Generated_Image_dbfe8e9cc44ae2cd_3.png","./logo.png"]'
               alt="Logo Asociación Cultural Libertaria Nazarena"
               class="w-full h-full object-cover"
-              onerror="if(this.src.indexOf('logo.png')===-1){this.src='./logo.png';}else{this.style.display='none';this.nextElementSibling.style.display='flex';}"
+              onerror="var fb=JSON.parse(this.dataset.fallbacks||'[]');var i=Number(this.dataset.fbIdx||0);if(i<fb.length){this.dataset.fbIdx=i+1;this.src=fb[i];}else{this.style.display='none';this.nextElementSibling.style.display='flex';}"
             />
             <div style="display:none;" class="w-full h-full bg-gradient-to-br from-[#111111] via-[#111111] to-[#c81018] items-center justify-center text-white font-display font-bold text-sm sm:text-lg tracking-wider">
               ACLN
@@ -370,7 +371,7 @@
           <div class="bg-zinc-50 border border-zinc-200 rounded p-4 text-sm space-y-2">
             <p class="font-bold text-[#111111]">Cómo actualizar tu blog en GitHub Pages:</p>
             <ol class="list-decimal list-inside space-y-1 text-zinc-700 text-xs">
-              <li>Sube el logo redondo <strong><code>Gemini_Generated_Image_dbfe8e9cc44ae2cd_3.png</code></strong> (o <code>logo.png</code>) en la misma carpeta que <code>index.html</code>.</li>
+              <li>Sube el logo redondo <strong><code>Gemini_Generated_Image_dbfe8e9cc44ae2cd_4.png</code></strong> (o <code>logo.png</code>) en la misma carpeta que <code>index.html</code>.</li>
               <li>Cuando añadas o borres contenido aquí, se guarda en tu navegador al instante.</li>
               <li>Pulsa el botón para descargar el <strong><code>index.html</code></strong> actualizado y reemplázalo en tu repositorio.</li>
             </ol>
