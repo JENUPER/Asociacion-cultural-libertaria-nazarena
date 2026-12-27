@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Asociación Cultural Libertaria Nazarena</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red-main: #c81018;
+      --red-dark: #9e0b12;
+      --black-main: #111111;
+    }
+    html, body {
+      overflow-x: hidden;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f4f5;
+      color: #18181b;
+    }
+    .font-display {
+      font-family: 'Oswald', sans-serif;
+    }
+    .hero-diagonal {
+      background: linear-gradient(128deg, #111111 0%, #111111 54%, #c81018 54.2%, #8f0a10 100%);
+    }
+    @media (max-width: 1024px) {
+      .hero-diagonal {
+        background: linear-gradient(180deg, #111111 0%, #111111 58%, #b10e15 58.2%, #8f0a10 100%);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+  <!-- Barra superior roja -->
+  <div class="bg-[#c81018] text-white text-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-4 h-9 flex items-center justify-between sm:justify-end gap-3 sm:gap-5">
+      <div class="flex items-center gap-3.5">
+        <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" title="Instagram" class="hover:opacity-80 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" title="Red social" class="hover:opacity-80 transition">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" title="Vídeos" class="hover:opacity-80 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+      </div>
+      <a href="mailto:asoculturallibertarianazarena@gmail.com" class="flex items-center gap-1.5 font-medium hover:underline truncate max-w-[200px] sm:max-w-none">
+        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/></svg>
+        <span class="truncate">asoculturallibertarianazarena@gmail.com</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Cabecera negra principal -->
+  <header class="bg-[#111111] text-white sticky top-0 z-40 shadow-lg border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-3 sm:px-4 h-[72px] sm:h-20 flex items-center justify-between gap-2 sm:gap-4">
+      <!-- Logo redondo + Nombre -->
+      <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0">
+        <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" title="Visitar nuestro Instagram" class="shrink-0 group">
+          <div class="w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-[#c81018] bg-white shadow-md flex items-center justify-center group-hover:scale-105 transition">
+            <img src="logo.png" alt="Logo Asociación Cultural Libertaria Nazarena" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div style="display:none;" class="w-full h-full bg-gradient-to-br from-[#111111] via-[#111111] to-[#c81018] items-center justify-center text-white font-display font-bold text-sm sm:text-lg tracking-wider">
+              ACLN
+            </div>
+          </div>
+        </a>
+        <a href="#inicio" class="leading-tight min-w-0">
+          <div class="font-display font-bold text-sm sm:text-xl tracking-wide text-white uppercase truncate">ASOCIACIÓN CULTURAL</div>
+          <div class="font-display font-bold text-sm sm:text-xl tracking-wide text-[#e11d26] uppercase truncate">LIBERTARIA NAZARENA</div>
+        </a>
+      </div>
+
+      <!-- Menú escritorio -->
+      <nav class="hidden lg:flex items-center gap-5 text-[13px] font-bold tracking-wider uppercase">
+        <a href="#inicio" class="text-[#e11d26] hover:text-white transition">Inicio</a>
+        <a href="#noticias" class="hover:text-[#e11d26] transition">Noticias</a>
+        <a href="#eventos" class="hover:text-[#e11d26] transition">Eventos</a>
+        <a href="#sevilla" class="hover:text-[#e11d26] transition">Sevilla</a>
+        <a href="#espana" class="hover:text-[#e11d26] transition">España</a>
+        <a href="#internacional" class="hover:text-[#e11d26] transition">Internacional</a>
+        <a href="#biblioteca" class="hover:text-[#e11d26] transition">Biblioteca PDF</a>
+        <a href="mailto:asoculturallibertarianazarena@gmail.com" class="hover:text-[#e11d26] transition">Contacto</a>
+        <button onclick="openAuthOrAdmin()" class="bg-[#c81018] hover:bg-[#9e0b12] text-white px-3.5 py-2 rounded text-xs font-bold tracking-wider transition flex items-center gap-1.5 shadow">
+          <span>+ PUBLICAR / ADMIN</span>
+        </button>
+      </nav>
+
+      <!-- Botón menú móvil -->
+      <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Abrir menú" class="lg:hidden shrink-0 p-2 rounded border border-zinc-700 text-white hover:bg-zinc-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-[#18181b] border-t border-zinc-800 px-4 py-4 space-y-1 text-sm font-bold uppercase tracking-wider shadow-xl">
+      <a href="#inicio" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 text-[#e11d26]">Inicio</a>
+      <a href="#noticias" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Noticias</a>
+      <a href="#eventos" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Eventos</a>
+      <a href="#sevilla" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Sevilla</a>
+      <a href="#espana" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">España</a>
+      <a href="#internacional" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Internacional</a>
+      <a href="#biblioteca" onclick="toggleMobileMenu()" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Biblioteca PDF</a>
+      <a href="mailto:asoculturallibertarianazarena@gmail.com" class="block py-2.5 border-b border-zinc-800 hover:text-[#e11d26]">Contacto</a>
+      <button onclick="toggleMobileMenu(); openAuthOrAdmin();" class="w-full mt-3 bg-[#c81018] hover:bg-[#9e0b12] text-white py-3 rounded font-bold tracking-wider">
+        + PUBLICAR / ADMIN
+      </button>
+    </div>
+  </header>
+
+  <!-- Sección Hero -->
+  <section id="inicio" class="hero-diagonal text-white py-8 sm:py-14 border-b-4 border-[#111111]">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+      <!-- Texto principal -->
+      <div class="lg:col-span-5 space-y-4 sm:space-y-5">
+        <h1 class="font-display font-bold text-3xl sm:text-5xl leading-[1.08] uppercase tracking-tight">
+          Voz libre, cultura y memoria histórica en Dos Hermanas
+        </h1>
+        <p class="text-zinc-200 text-sm sm:text-base leading-relaxed max-w-lg">
+          Espacio abierto de información, debate, agenda de actos y archivo documental en PDF de la Asociación Cultural Libertaria Nazarena.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#noticias" class="flex-1 sm:flex-none text-center bg-[#c81018] hover:bg-[#9e0b12] text-white font-bold text-xs uppercase tracking-wider px-5 py-3 rounded transition shadow">
+            Ver noticias
+          </a>
+          <a href="#biblioteca" class="flex-1 sm:flex-none text-center bg-zinc-900/90 hover:bg-black border border-zinc-600 text-white font-bold text-xs uppercase tracking-wider px-5 py-3 rounded transition">
+            Biblioteca PDF
+          </a>
+        </div>
+      </div>
+
+      <!-- Cuadrícula destacada (3 tarjetas) -->
+      <div id="heroGrid" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+        <!-- Se rellena dinámicamente con JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuerpo principal: 3 columnas -->
+  <main class="flex-1 bg-white py-8 sm:py-10">
+    <div class="max-w-7xl mx-auto px-4 space-y-10 sm:space-y-12">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <section id="noticias" class="lg:col-span-4 scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">Noticias</h2>
+          </div>
+          <div id="noticiasList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+
+        <section id="eventos" class="lg:col-span-4 scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">Eventos</h2>
+          </div>
+          <div id="eventosList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+
+        <section id="biblioteca" class="lg:col-span-4 scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">Biblioteca Digital PDF</h2>
+          </div>
+          <div id="bibliotecaList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+      </div>
+
+      <!-- Fila inferior: 3 columnas regionales -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-6 border-t border-zinc-200">
+        <section id="sevilla" class="scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">Sevilla</h2>
+          </div>
+          <div id="sevillaList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+
+        <section id="espana" class="scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">España</h2>
+          </div>
+          <div id="espanaList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+
+        <section id="internacional" class="scroll-mt-24">
+          <div class="flex items-center justify-between border-b-2 border-[#111111] pb-2 mb-4 sm:mb-5">
+            <h2 class="font-display font-bold text-2xl uppercase tracking-wide text-[#111111]">Internacional</h2>
+          </div>
+          <div id="internacionalList" class="space-y-3.5 sm:space-y-4"></div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="bg-[#111111] text-zinc-300 border-t-4 border-[#c81018]">
+    <div class="max-w-7xl mx-auto px-4 py-7 sm:py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="text-center sm:text-left">
+        <div class="font-display font-bold text-white uppercase tracking-wider text-base">
+          Asociación Cultural <span class="text-[#e11d26]">Libertaria Nazarena</span>
+        </div>
+        <div class="text-xs text-zinc-400 mt-0.5">Dos Hermanas, Sevilla · Cultura, Memoria y Acción Libre</div>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5 text-xs font-semibold uppercase tracking-wider">
+        <a href="https://www.instagram.com/libertarianazarena/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Instagram</a>
+        <a href="mailto:asoculturallibertarianazarena@gmail.com" class="hover:text-white transition">Contacto</a>
+        <button onclick="openAuthOrAdmin()" class="text-[#e11d26] hover:underline">Admin</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Lector de Noticia -->
+  <div id="readerModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-3 sm:p-4" onclick="if(event.target===this) closeReader()">
+    <div class="bg-white max-w-2xl w-full rounded-lg overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="relative h-48 sm:h-56 bg-zinc-900 shrink-0">
+        <img id="readerImg" src="" alt="" class="w-full h-full object-cover" />
+        <button onclick="closeReader()" class="absolute top-3 right-3 bg-black/75 hover:bg-black text-white w-9 h-9 rounded-full flex items-center justify-center font-bold">✕</button>
+        <span id="readerBadge" class="absolute bottom-3 left-4 bg-[#c81018] text-white text-[11px] font-bold uppercase px-2.5 py-1 rounded"></span>
+      </div>
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-3">
+        <div id="readerDate" class="text-xs font-semibold text-zinc-500 uppercase"></div>
+        <h3 id="readerTitle" class="font-display font-bold text-2xl sm:text-3xl text-[#111111]"></h3>
+        <p id="readerBody" class="text-zinc-700 leading-relaxed whitespace-pre-line text-sm sm:text-base"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Clave Admin -->
+  <div id="authModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4" onclick="if(event.target===this) closeAuth()">
+    <div class="bg-white max-w-sm w-full rounded-lg p-5 sm:p-6 shadow-2xl border-t-4 border-[#c81018] space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-display font-bold text-xl uppercase text-[#111111]">Acceso Administrador</h3>
+        <button onclick="closeAuth()" class="text-zinc-400 hover:text-zinc-700 font-bold text-lg">✕</button>
+      </div>
+      <p class="text-xs text-zinc-600">Introduce la clave de administración para crear, editar o borrar publicaciones.</p>
+      <input id="adminPinInput" type="password" placeholder="Clave de administrador" class="w-full border border-zinc-300 rounded px-3 py-2.5 text-sm focus:outline-none focus:border-[#c81018]" onkeydown="if(event.key==='Enter') verifyAdminPin()" />
+      <div id="authError" class="hidden text-xs text-red-600 font-semibold">Clave incorrecta.</div>
+      <button onclick="verifyAdminPin()" class="w-full bg-[#c81018] hover:bg-[#9e0b12] text-white font-bold text-xs uppercase tracking-wider py-3 rounded transition">
+        Entrar al panel
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal Panel de Administración -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-2 sm:p-6">
+    <div class="bg-white w-full max-w-4xl max-h-[94vh] rounded-lg shadow-2xl flex flex-col overflow-hidden">
+      <div class="bg-[#111111] text-white px-4 sm:px-5 py-3.5 flex items-center justify-between border-b-2 border-[#c81018] gap-2">
+        <div class="min-w-0">
+          <h3 class="font-display font-bold text-lg sm:text-xl uppercase tracking-wide truncate">Panel de Administración</h3>
+          <p class="text-[11px] text-zinc-400 truncate">Publica y descarga el index.html para GitHub.</p>
+        </div>
+        <button onclick="closeAdmin()" class="shrink-0 bg-zinc-800 hover:bg-zinc-700 px-3 py-1.5 rounded text-xs font-bold">Cerrar ✕</button>
+      </div>
+
+      <!-- Pestañas -->
+      <div class="flex border-b border-zinc-200 bg-zinc-50 text-[11px] sm:text-xs font-bold uppercase overflow-x-auto">
+        <button onclick="switchTab('noticia')" id="tabBtn-noticia" class="px-3.5 sm:px-4 py-3 border-b-2 border-[#c81018] text-[#c81018] whitespace-nowrap">1. Noticia</button>
+        <button onclick="switchTab('evento')" id="tabBtn-evento" class="px-3.5 sm:px-4 py-3 border-b-2 border-transparent text-zinc-600 hover:text-black whitespace-nowrap">2. Evento</button>
+        <button onclick="switchTab('libro')" id="tabBtn-libro" class="px-3.5 sm:px-4 py-3 border-b-2 border-transparent text-zinc-600 hover:text-black whitespace-nowrap">3. PDF</button>
+        <button onclick="switchTab('github')" id="tabBtn-github" class="px-3.5 sm:px-4 py-3 border-b-2 border-transparent text-zinc-600 hover:text-black whitespace-nowrap">4. GitHub</button>
+      </div>
+
+      <div class="p-4 sm:p-5 overflow-y-auto flex-1 space-y-6">
+        <!-- Tab Noticia -->
+        <form id="tab-noticia" onsubmit="saveNews(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Título</label>
+              <input id="nTitle" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: Acto cultural en Dos Hermanas" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Sección</label>
+              <select id="nSection" class="w-full border border-zinc-300 rounded px-3 py-2 text-sm">
+                <option value="noticias">Noticias</option>
+                <option value="sevilla">Sevilla</option>
+                <option value="espana">España</option>
+                <option value="internacional">Internacional</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Fecha</label>
+              <input id="nDate" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: 27 Dic 2026" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">URL de Imagen (opcional)</label>
+              <input id="nImg" class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="https://..." />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase mb-1">Contenido completo</label>
+            <textarea id="nBody" required rows="4" class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Escribe aquí la noticia completa..."></textarea>
+          </div>
+          <label class="inline-flex items-center gap-2 text-xs font-semibold">
+            <input id="nFeatured" type="checkbox" class="accent-[#c81018]" /> Destacar en la portada (Hero)
+          </label>
+          <button type="submit" class="w-full sm:w-auto block bg-[#c81018] hover:bg-[#9e0b12] text-white font-bold text-xs uppercase px-5 py-3 rounded">Guardar Noticia</button>
+        </form>
+
+        <!-- Tab Evento -->
+        <form id="tab-evento" onsubmit="saveEvent(event)" class="hidden space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Título del evento</label>
+              <input id="eTitle" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: Presentación de libro" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Lugar</label>
+              <input id="ePlace" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: Dos Hermanas, Sevilla" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Día (número)</label>
+              <input id="eDay" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="15" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Mes (3 letras)</label>
+              <input id="eMonth" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="ENE" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Hora</label>
+              <input id="eTime" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="18:30 horas" />
+            </div>
+          </div>
+          <button type="submit" class="w-full sm:w-auto bg-[#c81018] hover:bg-[#9e0b12] text-white font-bold text-xs uppercase px-5 py-3 rounded">Guardar Evento</button>
+        </form>
+
+        <!-- Tab Libro PDF -->
+        <form id="tab-libro" onsubmit="saveBook(event)" class="hidden space-y-4">
+          <div class="bg-blue-50 border border-blue-200 rounded p-3 text-xs text-blue-900 space-y-1">
+            <p class="font-bold">Cómo subir un PDF desde Google Drive (en 3 pasos):</p>
+            <ol class="list-decimal list-inside space-y-0.5">
+              <li>Sube el PDF a tu Google Drive, pulsa <strong>Compartir</strong> y elige <strong>"Cualquier persona con el enlace"</strong> (lector).</li>
+              <li>Pulsa <strong>Copiar enlace</strong> y pégalo aquí abajo.</li>
+              <li>El blog lo convierte solo en un <strong>botón de descarga directa</strong>.</li>
+            </ol>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Título del libro / documento</label>
+              <input id="bTitle" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: La conquista del pan" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Autor / Editorial</label>
+              <input id="bAuthor" required class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: Piotr Kropotkin" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Tamaño (opcional)</label>
+              <input id="bSize" class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Ej: 4,2 MB" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase mb-1">Enlace de Google Drive (o URL directa)</label>
+              <input id="bUrl" required oninput="previewDriveLink()" class="w-full border border-zinc-300 rounded px-3 py-2 text-sm" placeholder="Pega aquí el enlace de compartir de Drive" />
+              <p id="drivePreviewMsg" class="text-[11px] mt-1 font-semibold hidden"></p>
+            </div>
+          </div>
+          <button type="submit" class="w-full sm:w-auto bg-[#c81018] hover:bg-[#9e0b12] text-white font-bold text-xs uppercase px-5 py-3 rounded">Guardar PDF</button>
+        </form>
+
+        <!-- Tab Subir a GitHub -->
+        <div id="tab-github" class="hidden space-y-4">
+          <div class="bg-zinc-50 border border-zinc-200 rounded p-4 text-sm space-y-2">
+            <p class="font-bold text-[#111111]">Cómo actualizar tu blog en GitHub Pages:</p>
+            <ol class="list-decimal list-inside space-y-1 text-zinc-700 text-xs">
+              <li>Sube tu logo redondo con el nombre exacto <strong><code>logo.png</code></strong> en la misma carpeta que <code>index.html</code>.</li>
+              <li>Cuando añadas o borres contenido aquí, se guarda en tu navegador al instante.</li>
+              <li>Pulsa el botón para descargar el <strong><code>index.html</code></strong> actualizado y reemplázalo en tu repositorio.</li>
+            </ol>
+          </div>
+          <button onclick="downloadUpdatedHTML()" class="w-full sm:w-auto bg-[#111111] hover:bg-black text-white font-bold text-xs uppercase px-5 py-3 rounded shadow">
+            ⬇ Descargar index.html actualizado
+          </button>
+        </div>
+
+        <!-- Listado rápido para borrar -->
+        <div class="border-t border-zinc-200 pt-4">
+          <h4 class="text-xs font-bold uppercase text-zinc-500 mb-2">Gestionar elementos publicados</h4>
+          <div id="adminManageList" class="space-y-1.5 max-h-48 overflow-y-auto text-xs"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ADMIN_PIN = "nazarena1936";
+
+    const INITIAL_DATA = /*DATA_START*/{
+      news: [
+        {
+          id: 1,
+          section: "noticias",
+          featured: true,
+          title: "Acto cultural de la Asociación en Dos Hermanas",
+          date: "27 Dic 2026",
+          img: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80",
+          body: "Celebramos un nuevo encuentro abierto en Dos Hermanas dedicado a la cultura libre, el pensamiento crítico y la memoria histórica local."
+        },
+        {
+          id: 2,
+          section: "noticias",
+          featured: true,
+          title: "Presentación de libro y coloquio abierto",
+          date: "22 Dic 2026",
+          img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80",
+          body: "Compartimos lecturas, debate y documentación en formato abierto para todos los vecinos y vecinas interesados."
+        },
+        {
+          id: 3,
+          section: "noticias",
+          featured: true,
+          title: "Memoria y organización vecinal en el municipio",
+          date: "18 Dic 2026",
+          img: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?auto=format&fit=crop&w=900&q=80",
+          body: "Crónica de las últimas jornadas participativas y los próximos objetivos culturales para el próximo trimestre."
+        },
+        {
+          id: 4,
+          section: "sevilla",
+          featured: false,
+          title: "Encuentro de colectivos culturales en Sevilla",
+          date: "15 Dic 2026",
+          img: "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=600&q=80",
+          body: "Diversas asociaciones de la provincia se reúnen para coordinar agendas de presentaciones, proyecciones y biblioteca compartida."
+        },
+        {
+          id: 5,
+          section: "espana",
+          featured: false,
+          title: "Nuevas publicaciones de historia social y memoria",
+          date: "12 Dic 2026",
+          img: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&q=80",
+          body: "Recopilación de ensayos, reediciones y archivos históricos disponibles para consulta y descarga libre."
+        },
+        {
+          id: 6,
+          section: "internacional",
+          featured: false,
+          title: "Red internacional de archivos y cultura libre",
+          date: "10 Dic 2026",
+          img: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80",
+          body: "Iniciativas alrededor de Europa y América Latina que digitalizan prensa histórica y libros de dominio público."
+        }
+      ],
+      events: [
+        { id: 101, day: "15", month: "ENE", title: "Presentación de libro en Dos Hermanas", time: "19:00 horas", place: "Asociación Cultural, Dos Hermanas" },
+        { id: 102, day: "22", month: "ENE", title: "Charla-coloquio de memoria histórica", time: "18:30 horas", place: "Salón de Actos Local" },
+        { id: 103, day: "05", month: "FEB", title: "Jornada de intercambio de libros", time: "17:30 horas", place: "Dos Hermanas, Sevilla" }
+      ],
+      books: [
+        { id: 201, title: "Cuadernos de Cultura y Memoria", author: "ACLN Archivo", size: "4,2 MB", url: "#" },
+        { id: 202, title: "Antología de Prensa Histórica", author: "Varios Autores", size: "8,5 MB", url: "#" },
+        { id: 203, title: "Guía de Archivo Digital Libre", author: "Edición Abierta", size: "3,1 MB", url: "#" }
+      ]
+    }/*DATA_END*/;
+
+    let appData = JSON.parse(localStorage.getItem("acln_blog_data")) || INITIAL_DATA;
+    let isAdminAuth = false;
+
+    function persist() {
+      localStorage.setItem("acln_blog_data", JSON.stringify(appData));
+      renderAll();
+    }
+
+    function renderAll() {
+      const featured = appData.news.filter(n => n.featured).slice(0, 3);
+      const heroEl = document.getElementById("heroGrid");
+      heroEl.innerHTML = featured.map((n, idx) => `
+        <article onclick="openReader(${n.id})" class="cursor-pointer group relative rounded-lg overflow-hidden shadow-lg bg-zinc-900 ${idx === 0 ? 'sm:row-span-2 min-h-[200px] sm:min-h-[240px]' : 'min-h-[140px]'}">
+          <img src="${n.img || 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80'}" alt="" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-85" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent flex flex-col justify-end p-4">
+            <span class="self-start bg-[#c81018] text-white text-[10px] font-bold uppercase px-2 py-0.5 rounded mb-2">${n.section}</span>
+            <h3 class="font-display font-bold text-white ${idx === 0 ? 'text-xl sm:text-2xl' : 'text-base'} leading-snug group-hover:text-red-300 transition">${n.title}</h3>
+          </div>
+        </article>
+      `).join("");
+
+      renderNewsList("noticias", "noticiasList");
+      renderNewsList("sevilla", "sevillaList");
+      renderNewsList("espana", "espanaList");
+      renderNewsList("internacional", "internacionalList");
+
+      document.getElementById("eventosList").innerHTML = appData.events.map(e => `
+        <div class="flex items-start gap-3.5 bg-zinc-50 border border-zinc-200 rounded-lg p-3 hover:border-[#c81018] transition">
+          <div class="w-14 shrink-0 bg-white border border-zinc-300 rounded text-center overflow-hidden shadow-sm">
+            <div class="bg-[#c81018] text-white text-[10px] font-bold uppercase py-0.5">${e.month}</div>
+            <div class="font-display font-bold text-2xl text-[#111111] py-1">${e.day}</div>
+          </div>
+          <div class="min-w-0">
+            <h3 class="font-bold text-sm text-[#111111] leading-snug">${e.title}</h3>
+            <div class="text-xs text-zinc-600 mt-1">🕒 ${e.time}</div>
+            <div class="text-xs text-zinc-500">📍 ${e.place}</div>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("bibliotecaList").innerHTML = appData.books.map(b => `
+        <div class="flex items-start gap-3 bg-zinc-50 border border-zinc-200 rounded-lg p-3 hover:border-[#c81018] transition">
+          <div class="w-14 h-20 shrink-0 rounded bg-gradient-to-br from-[#111111] to-[#c81018] text-white flex flex-col items-center justify-center p-1 text-center shadow">
+            <span class="text-[9px] font-bold uppercase tracking-wider opacity-80">PDF</span>
+            <span class="font-display font-bold text-xs leading-tight mt-0.5">ACLN</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <h3 class="font-bold text-sm text-[#111111] leading-snug">${b.title}</h3>
+            <div class="text-xs text-zinc-500 mt-0.5">${b.author}${b.size ? ' · ' + b.size : ''}</div>
+            <a href="${b.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 mt-2 bg-[#c81018] hover:bg-[#9e0b12] text-white text-[11px] font-bold px-3 py-1.5 rounded transition">
+              ⬇ Descargar PDF
+            </a>
+          </div>
+        </div>
+      `).join("");
+
+      renderAdminList();
+    }
+
+    function renderNewsList(section, targetId) {
+      const items = appData.news.filter(n => n.section === section);
+      const el = document.getElementById(targetId);
+      if (!items.length) {
+        el.innerHTML = `<p class="text-xs text-zinc-400 italic">No hay entradas en esta sección todavía.</p>`;
+        return;
+      }
+      el.innerHTML = items.map(n => `
+        <article onclick="openReader(${n.id})" class="cursor-pointer group flex gap-3 bg-zinc-50 border border-zinc-200 rounded-lg p-2.5 hover:border-[#c81018] transition">
+          <img src="${n.img || 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=400&q=80'}" alt="" class="w-24 h-20 object-cover rounded shrink-0 bg-zinc-200" />
+          <div class="min-w-0 flex-1">
+            <span class="inline-block bg-[#c81018] text-white text-[9px] font-bold uppercase px-1.5 py-0.5 rounded">${n.section}</span>
+            <h3 class="font-bold text-sm text-[#111111] leading-snug mt-1 group-hover:text-[#c81018] transition line-clamp-2">${n.title}</h3>
+            <div class="text-[11px] text-zinc-500 mt-1">${n.date}</div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function openReader(id) {
+      const item = appData.news.find(n => n.id === id);
+      if (!item) return;
+      document.getElementById("readerImg").src = item.img || "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80";
+      document.getElementById("readerBadge").textContent = item.section;
+      document.getElementById("readerDate").textContent = item.date;
+      document.getElementById("readerTitle").textContent = item.title;
+      document.getElementById("readerBody").textContent = item.body;
+      document.getElementById("readerModal").classList.remove("hidden");
+    }
+    function closeReader() { document.getElementById("readerModal").classList.add("hidden"); }
+
+    function toggleMobileMenu() { document.getElementById("mobileMenu").classList.toggle("hidden"); }
+
+    function openAuthOrAdmin() {
+      if (isAdminAuth) {
+        document.getElementById("adminModal").classList.remove("hidden");
+      } else {
+        document.getElementById("authError").classList.add("hidden");
+        document.getElementById("adminPinInput").value = "";
+        document.getElementById("authModal").classList.remove("hidden");
+      }
+    }
+    function closeAuth() { document.getElementById("authModal").classList.add("hidden"); }
+    function closeAdmin() { document.getElementById("adminModal").classList.add("hidden"); }
+
+    function verifyAdminPin() {
+      const val = document.getElementById("adminPinInput").value;
+      if (val === ADMIN_PIN) {
+        isAdminAuth = true;
+        closeAuth();
+        document.getElementById("adminModal").classList.remove("hidden");
+      } else {
+        document.getElementById("authError").classList.remove("hidden");
+      }
+    }
+
+    function switchTab(tab) {
+      ["noticia", "evento", "libro", "github"].forEach(t => {
+        document.getElementById("tab-" + t).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById("tabBtn-" + t);
+        btn.classList.toggle("border-[#c81018]", t === tab);
+        btn.classList.toggle("text-[#c81018]", t === tab);
+        btn.classList.toggle("border-transparent", t !== tab);
+        btn.classList.toggle("text-zinc-600", t !== tab);
+      });
+    }
+
+    function saveNews(e) {
+      e.preventDefault();
+      appData.news.unshift({
+        id: Date.now(),
+        section: document.getElementById("nSection").value,
+        featured: document.getElementById("nFeatured").checked,
+        title: document.getElementById("nTitle").value.trim(),
+        date: document.getElementById("nDate").value.trim(),
+        img: document.getElementById("nImg").value.trim(),
+        body: document.getElementById("nBody").value.trim()
+      });
+      e.target.reset();
+      persist();
+      alert("Noticia guardada correctamente.");
+    }
+
+    function saveEvent(e) {
+      e.preventDefault();
+      appData.events.unshift({
+        id: Date.now(),
+        title: document.getElementById("eTitle").value.trim(),
+        place: document.getElementById("ePlace").value.trim(),
+        day: document.getElementById("eDay").value.trim(),
+        month: document.getElementById("eMonth").value.trim().toUpperCase(),
+        time: document.getElementById("eTime").value.trim()
+      });
+      e.target.reset();
+      persist();
+      alert("Evento guardado correctamente.");
+    }
+
+    function convertDriveToDirectDownload(url) {
+      const cleanUrl = url.trim();
+      const matchFile = cleanUrl.match(/\/d\/([a-zA-Z0-9_-]{15,})/);
+      const matchId = cleanUrl.match(/[?&]id=([a-zA-Z0-9_-]{15,})/);
+      const id = matchFile ? matchFile[1] : (matchId ? matchId[1] : null);
+      if (id && cleanUrl.includes("drive.google.com")) {
+        return `https://drive.google.com/uc?export=download&id=${id}`;
+      }
+      return cleanUrl;
+    }
+
+    function previewDriveLink() {
+      const raw = document.getElementById("bUrl").value;
+      const msg = document.getElementById("drivePreviewMsg");
+      if (!raw.trim()) {
+        msg.classList.add("hidden");
+        return;
+      }
+      const converted = convertDriveToDirectDownload(raw);
+      msg.classList.remove("hidden");
+      if (converted !== raw.trim()) {
+        msg.className = "text-[11px] mt-1 font-semibold text-green-700";
+        msg.textContent = "✓ Enlace de Google Drive detectado: se descargará directamente.";
+      } else {
+        msg.className = "text-[11px] mt-1 font-semibold text-zinc-500";
+        msg.textContent = "Enlace directo guardado tal cual.";
+      }
+    }
+
+    function saveBook(e) {
+      e.preventDefault();
+      const finalUrl = convertDriveToDirectDownload(document.getElementById("bUrl").value);
+      appData.books.unshift({
+        id: Date.now(),
+        title: document.getElementById("bTitle").value.trim(),
+        author: document.getElementById("bAuthor").value.trim(),
+        size: document.getElementById("bSize").value.trim(),
+        url: finalUrl
+      });
+      e.target.reset();
+      document.getElementById("drivePreviewMsg").classList.add("hidden");
+      persist();
+      alert("PDF añadido con descarga directa.");
+    }
+
+    function deleteItem(type, id) {
+      if (!confirm("¿Eliminar este elemento?")) return;
+      appData[type] = appData[type].filter(x => x.id !== id);
+      persist();
+    }
+
+    function renderAdminList() {
+      const rows = [
+        ...appData.news.map(n => `<div class="flex justify-between items-center gap-2 bg-zinc-50 px-2.5 py-1.5 rounded border"><span class="truncate"><b>[${n.section.toUpperCase()}]</b> ${n.title}</span><button onclick="deleteItem('news', ${n.id})" class="text-red-600 font-bold hover:underline shrink-0">Borrar</button></div>`),
+        ...appData.events.map(ev => `<div class="flex justify-between items-center gap-2 bg-zinc-50 px-2.5 py-1.5 rounded border"><span class="truncate"><b>[EVENTO]</b> ${ev.title} (${ev.day} ${ev.month})</span><button onclick="deleteItem('events', ${ev.id})" class="text-red-600 font-bold hover:underline shrink-0">Borrar</button></div>`),
+        ...appData.books.map(b => `<div class="flex justify-between items-center gap-2 bg-zinc-50 px-2.5 py-1.5 rounded border"><span class="truncate"><b>[PDF]</b> ${b.title}</span><button onclick="deleteItem('books', ${b.id})" class="text-red-600 font-bold hover:underline shrink-0">Borrar</button></div>`)
+      ];
+      document.getElementById("adminManageList").innerHTML = rows.join("");
+    }
+
+    function downloadUpdatedHTML() {
+      const docHTML = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const updated = docHTML.replace(/\/\*DATA_START\*\/[\s\S]*?\/\*DATA_END\*\//, `/*DATA_START*/${JSON.stringify(appData, null, 2)}/*DATA_END*/`);
+      const blob = new Blob([updated], { type: "text/html;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "index.html";
+      a.click();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
